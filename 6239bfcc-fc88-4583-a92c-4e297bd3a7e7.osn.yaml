@@ -7,10 +7,13 @@ graph:
   parent_osn_ids: []
   child_osn_ids: []
   standard_ancestor_osn_ids: []
-output_spec: |
-    a "hello world" page, in blue and green colors, which ask for the name of the user, and then print, "Hello" followed by the name of the user which it got :)
+output_spec: >-
+  "hello world" page, in blue and green colors, which ask for the name of the user, and then print,
+  "Hello" followed by the name of the user which it got :)
 success_evidences:
   - evidence_id: ev.direct.screen_shot.1
     kind: SCREEN-SHOT
     direct: true
-    inspection_prompt: "The delivered page after entering a name and submitting, showing the greeting 'Hello' followed by the entered name, with blue and green colors applied to the form and greeting display"
+    inspection_prompt: >-
+      The delivered page after entering a name and submitting, showing the greeting 'Hello' followed
+      by the entered name, with blue and green colors applied to the form and greeting display
