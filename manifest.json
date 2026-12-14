@@ -1,9 +1,39 @@
 {
+  "manifest_version": 2,
   "id": "hello-world-lab",
   "title": "Hello World lab",
+  "root_osn_id": "6239bfcc-fc88-4583-a92c-4e297bd3a7e7.osn",
   "description": "Sandbox package: Hello World, Bootstrap single-page standards, and Input safety as three disconnected volume roots (no native or standard links). Same titles/bodies as the gallery originals; distinct ids for relationship experiments.",
   "glyph": "▣",
-  "root_osn_id": "6239bfcc-fc88-4583-a92c-4e297bd3a7e7.osn",
   "target_tool_profile": "software_coding_agent",
-  "medium": "software"
+  "medium": "software",
+  "osns": [
+    {
+      "id": "6239bfcc-fc88-4583-a92c-4e297bd3a7e7.osn",
+      "path": "6239bfcc-fc88-4583-a92c-4e297bd3a7e7.osn.yaml",
+      "graph": {
+        "parent_osn_ids": [],
+        "child_osn_ids": [],
+        "standard_ancestor_osn_ids": []
+      }
+    },
+    {
+      "id": "65396eb4-2982-48b1-af00-7e9eb69cc421.osn",
+      "path": "65396eb4-2982-48b1-af00-7e9eb69cc421.osn.yaml",
+      "graph": {
+        "parent_osn_ids": [],
+        "child_osn_ids": [],
+        "standard_ancestor_osn_ids": []
+      }
+    },
+    {
+      "id": "81e4a0b3-1893-45f4-bde8-4d415f4ba74f.osn",
+      "path": "81e4a0b3-1893-45f4-bde8-4d415f4ba74f.osn.yaml",
+      "graph": {
+        "parent_osn_ids": [],
+        "child_osn_ids": [],
+        "standard_ancestor_osn_ids": []
+      }
+    }
+  ]
 }
