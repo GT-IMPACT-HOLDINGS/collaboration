@@ -7,9 +7,7 @@ graph:
   parent_osn_ids: []
   child_osn_ids: []
   standard_ancestor_osn_ids: []
-output_spec: >-
-  "hello world" page, in red colors, which ask for the name of the user, and then print, "Hello"
-  followed by the name of the user which it got :)
+output_spec: "\"hello world\" page, in green\_colors, which ask for the name of the user, and then print, \"Hello\" followed by the name of the user which it got :)"
 success_evidences:
   - evidence_id: ev.direct.screen_shot.1
     kind: SCREEN-SHOT
